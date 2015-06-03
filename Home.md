@@ -1,7 +1,7 @@
 Account
 ----
-* Account/AccountStatus - client.account.status
-* Account/APIKeyInfo - client.account.api_key_info
+* Account/AccountStatus - **client.account.status**
+* Account/APIKeyInfo - **client.account.api_key_info**
 * Account/Characters
 
 Api
@@ -96,7 +96,7 @@ Map
 --
 * Map/FacWarSystems
 * Map/Jumps
-* Map/Kills - client.map.kills
+* Map/Kills - **client.map.kills**
 * Map/Sovereignty
 * Map/SovereigntyStatus
 

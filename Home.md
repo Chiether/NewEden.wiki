@@ -2,7 +2,7 @@ Account
 ----
 * Account/AccountStatus
 * Account/APIKeyInfo
-* Account/Characters
+* [In Progress] Account/Characters
 
 Api
 ----
@@ -10,11 +10,11 @@ Api
 
 Char
 ----
-* Char/AccountBalance
+* [In Progress] Char/AccountBalance
 * Char/AssetList
 * Char/Blueprints
 * Char/CalendarEventAttendees
-* Char/CharacterSheet
+* [In Progress] Char/CharacterSheet
 * Char/ContactList
 * Char/ContactNotifications
 * Char/ContractBids
@@ -33,7 +33,6 @@ Char
 * Char/Notifications
 * Char/NotificationTexts
 * Char/PlanetaryColonies
-* C cont.
 * Char/PlanetaryLinks
 * Char/PlanetaryPins
 * Char/PlanetaryRoutes
@@ -97,7 +96,7 @@ Map
 --
 * Map/FacWarSystems
 * Map/Jumps
-* Map/Kills -- support!
+* [SUPPORT] Map/Kills
 * Map/Sovereignty
 * Map/SovereigntyStatus
 

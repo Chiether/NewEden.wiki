@@ -2,7 +2,7 @@ Account
 ----
 * Account/AccountStatus - **client.account.status**
 * Account/APIKeyInfo - **client.account.api_key_info**
-* Account/Characters
+* Account/Characters - **client.account.characters**
 
 Api
 ----
@@ -94,11 +94,11 @@ Eve
 
 Map
 --
-* Map/FacWarSystems
-* Map/Jumps
+* Map/FacWarSystems - **client.map.faction_wars**
+* Map/Jumps - **client.map.jumps**
 * Map/Kills - **client.map.kills**
-* Map/Sovereignty
-* Map/SovereigntyStatus
+* Map/Sovereignty - **client.map.sovereignties**
+* Map/SovereigntyStatus - API has been removed.
 
 Others
 ----
